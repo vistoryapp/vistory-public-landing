@@ -1,3 +1,15 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "destination": "/collect",
+      "source": "/collect/:qr_id"
+    }
+  ],
+  "crons": [
+    {
+      "schedule": "* * * * *",
+      "path": "/api/collection-event-dispatch"
+    }
+  ]
 }
